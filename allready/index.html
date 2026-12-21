@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="it" class="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AllReady, un’app per i camerieri – Mattia Bresciani</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../css/site.css">
+<style>
+.pp{list-style:none;padding:0;margin:8px 0 0}
+.pp li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:8px 36px;padding:22px 0;border-top:1px solid var(--line)}
+.pp li:last-child{border-bottom:1px solid var(--line)}
+.pp b{font-family:"Inter Tight";font-size:18px;display:block;line-height:1.3}
+.pp i{display:block;color:var(--soft);font-size:15px;margin-top:4px}
+.pp small{display:block;color:var(--c);font-weight:600;font-size:14px;margin-top:8px}
+.pp span{color:var(--ink)}
+.colors{display:flex;gap:22px;flex-wrap:wrap;margin:20px 0 0;font-size:15px;color:var(--soft)}
+.colors span{display:inline-flex;align-items:center;gap:8px}
+.colors i{width:14px;height:14px;border-radius:4px;display:inline-block}
+@media(max-width:640px){.pp li{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="home" href="../index.html">Mattia Bresciani</a>
+  <a href="../index.html#progetti">Progetti</a><a href="../index.html#contatti">Contatti</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <span class="label">Progettazione di interfacce grafiche · 2025</span>
+  <h1>AllReady, un’app per i camerieri</h1>
+  <p class="lead">Nelle ore di punta un cameriere deve ricordare tavoli, ordini, allergeni e piatti del giorno, e comunicare in fretta con cucina e cassa. Abbiamo progettato un’app per il personale di sala che organizza il servizio senza rallentarlo.</p>
+  <dl class="facts">
+    <div><dt>Contesto</dt><dd>Corso di Progettazione di interfacce grafiche, Università di Trento</dd></div>
+    <div><dt>Team</dt><dd>3 studenti: Davide Bocchi, Mattia Bresciani, Gianluca Casagrande</dd></div>
+    <div><dt>Ruolo</dt><dd>Analisi del dominio, concept, prototipazione</dd></div>
+    <div><dt>Strumenti</dt><dd>Figma, Material Design 3</dd></div>
+    <div><dt>Periodo</dt><dd>01/2025 – 02/2025</dd></div>
+  </dl>
+</div></section>
+
+<div class="band"><div class="wrap">
+  <div class="devices">
+    <div class="phone"><img src="img/compatta.png" alt="Visualizzazione compatta dei tavoli colorati per stato" width="412" height="892"></div>
+    <div class="phone"><img src="img/planimetria.png" alt="Planimetria interattiva della sala" width="412" height="892"></div>
+    <div class="phone"><img src="img/tavolo.png" alt="Bottom sheet con le azioni del tavolo selezionato" width="412" height="892"></div>
+  </div>
+</div></div>
+
+<div class="wrap">
+  <section class="sec">
+    <h2>Un lavoro frenetico, pieno di cose da ricordare</h2>
+    <div class="body">
+      <p class="big">Quando il locale è pieno basta un tavolo dimenticato o un ordine trascritto male per rallentare tutto il servizio.</p>
+      <p>Il cameriere prende le ordinazioni, gestisce richieste personalizzate e imprevisti, e fa da ponte tra clienti, cucina e cassa.</p>
+      <p>L’obiettivo del committente era migliorare l’organizzazione tra cucina, camerieri e cassa per offrire un servizio migliore e aumentare gli incassi.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Vincoli non negoziabili</h2>
+    <div class="body">
+      <p>Un servizio ad uso esclusivo del personale, che non intralci in nessun modo il lavoro durante il servizio e che funzioni su dispositivi aziendali o personali.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Capire il ristorante prima di disegnare</h2>
+    <div class="body">
+      <p>Abbiamo studiato il dominio con il Contextual Inquiry e una mappa concettuale delle attività del cameriere, divise tra pre-servizio e servizio. Ne sono usciti cinque modelli.</p>
+      <ul class="points">
+        <li><b>Artefatti</b><span>Tavoli, menù, cassa, taccuini o software per le ordinazioni.</span></li>
+        <li><b>Sequenze</b><span>Accogliere, accompagnare al tavolo, prendere l’ordine, comunicarlo alla cucina, servire.</span></li>
+        <li><b>Flussi</b><span>Con i colleghi sullo stato dei tavoli, con la cucina sui tempi, con la cassa sui coperti.</span></li>
+        <li><b>Spazio fisico</b><span>Ingresso, più sale, cucina, zona cassa.</span></li>
+        <li><b>Cultura</b><span>Regole formali come le prenotazioni e informali come “il cliente ha sempre ragione”.</span></li>
+      </ul>
+      <div class="people" style="margin-top:44px">
+        <div><div class="who"><span class="av">C</span><div><b>Camilla, la stagionale</b><small>17 anni, assunta per l’estate o il Natale</small></div></div><p>Non conosce il locale e chiede spesso aiuto. Dimentica quali tavoli sono prenotati e fatica a ricordare piatti del giorno, ingredienti e allergeni. Nelle ore di punta non sta al passo e la comunicazione con i colleghi peggiora.</p></div>
+        <div><div class="who"><span class="av">F</span><div><b>Franco, il veterano</b><small>48 anni, cameriere da tutta la vita</small></div></div><p>Conosce il locale a memoria e vuole velocizzare il proprio lavoro e quello dei colleghi. È il punto di riferimento della sala e corregge gli errori degli altri: una fonte continua di stress e rallentamenti.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Sette pain point, una risposta per ciascuno</h2>
+    <div class="body">
+      <p>Ogni funzione dell’app nasce da un pain point delle due personas: è il criterio che abbiamo usato per tenere o scartare le idee.</p>
+      <ul class="pp">
+        <li><div><b>Mansioni poco chiare</b><i>“Voglio che ognuno sappia cosa deve fare e sia più indipendente”</i><small>Camilla e Franco</small></div><span>Tavoli colorati per stato e un bottom sheet che mostra solo le azioni possibili per quel tavolo.</span></li>
+        <li><div><b>Ordini lenti da segnare</b><i>“Impiego troppo tempo a segnare le ordinazioni”</i><small>Franco</small></div><span>Menù per categorie e pulsanti + e − per aggiungere portate senza scrivere.</span></li>
+        <li><div><b>Comunicazione lenta con la cucina</b><small>Franco</small></div><span>Un solo pulsante «Invia alla cucina» in fondo al riepilogo dell’ordine.</span></li>
+        <li><div><b>Ingredienti e allergeni</b><i>“Non riesco a ricordarli”</i><small>Camilla, e ne beneficia anche Franco</small></div><span>Ogni piatto si espande e mostra ingredienti e allergeni.</span></li>
+        <li><div><b>Incomprensioni con la cucina nelle ore di punta</b><small>Camilla</small></div><span>L’ordine parte dall’app con voci precompilate, senza trascrizioni a mano.</span></li>
+        <li><div><b>Piatti del giorno da ricordare</b><small>Camilla</small></div><span>Nel menù due schede: «Piatti del giorno» e «Piatti terminati».</span></li>
+        <li><div><b>Orientarsi nel locale</b><small>Camilla</small></div><span>Una planimetria interattiva di ogni sala, con i tavoli nella loro posizione reale.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Dalle idee individuali al prototipo</h2>
+    <div class="body">
+      <ol class="steps">
+        <li><div><b>Ognuno per conto suo</b><span>Ciascuno ha disegnato prototipi low-fidelity per alcuni pain point. Quando tre persone arrivano a idee simili, come la planimetria interattiva, è un buon segnale.</span></div></li>
+        <li><div><b>Il design space</b><span>Abbiamo confrontato tutte le soluzioni in un unico spazio e tenuto le più efficaci, cercando ispirazione in prodotti esistenti.</span></div></li>
+        <li><div><b>Prototipi di gruppo</b><span>La sfida più grande è stata lo stato del tavolo: come mostrarlo, come cambiarlo e come renderlo intuitivo. Ci siamo tornati sopra più volte.</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Cosa abbiamo tolto, e perché</h2>
+    <div class="body">
+      <ul class="points">
+        <li><b>La ricerca nel menù</b><span>Doveva velocizzare gli ordini, ma un menù ha pochi piatti e scrivere al telefono durante il servizio avrebbe rallentato. Le categorie sono più veloci.</span></li>
+        <li><b>La to-do list</b><span>Mostrare a ogni cameriere i compiti in tempo reale sembrava utile, ma era superflua e difficile da gestire durante il servizio.</span></li>
+        <li><b>Login e selezione utente</b><span>Pensato per il supervisore, ma nessuna funzione tracciava davvero l’attività dei dipendenti e non rispondeva a nessun pain point.</span></li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+<div class="band" style="margin-top:clamp(48px,7vw,96px)"><div class="wrap split">
+  <div class="devices flat">
+    <div class="phone" style="width:min(46%,250px)"><img src="img/sala3.png" alt="Sala con i tavoli in rosso, giallo e verde" width="412" height="892"></div>
+    <div class="phone" style="width:min(46%,250px)"><img src="img/tavolo.png" alt="Bottom sheet di un tavolo con le azioni disponibili" width="412" height="892"></div>
+  </div>
+  <div>
+    <h2>Lo stato del tavolo, a colpo d’occhio</h2>
+    <ul class="points" style="margin-top:24px">
+      <li><b>Rosso, giallo, verde</b><span>Occupato, prenotato, libero: un codice già noto, che si legge anche passando da una sala all’altra.</span></li>
+      <li><b>Due viste</b><span>La visualizzazione compatta per avere tutto in uno schermo, la planimetria per chi deve ancora imparare dove sono i tavoli.</span></li>
+      <li><b>Un tavolo, le sue azioni</b><span>Toccandolo si apre un bottom sheet con stato, coperti, nuovo ordine e riepilogo; la sala dietro si oscura per tenere l’attenzione sul tavolo.</span></li>
+      <li><b>Solo ciò che ha senso</b><span>Su un tavolo prenotato non si possono aggiungere ordini: le opzioni non disponibili sono disattivate.</span></li>
+    </ul>
+    <div class="colors"><span><i style="background:#FF6159"></i>Occupato</span><span><i style="background:#F2E445"></i>Prenotato</span><span><i style="background:#6BE26F"></i>Libero</span></div>
+  </div>
+</div></div>
+
+<div class="wrap">
+  <section class="sec">
+    <h2>Dal tavolo alla cucina in pochi tocchi</h2>
+    <div class="body">
+      <p>Il secondo user flow segue un ordine completo: dalla mappa dei tavoli al menù, fino all’invio in cucina.</p>
+      <ol class="steps">
+        <li><div><b>Scegli il tavolo</b><span>dalla visualizzazione compatta</span></div></li>
+        <li><div><b>Apri il menù</b><span>categorie, piatti del giorno e terminati</span></div></li>
+        <li><div><b>Aggiungi le portate</b><span>con + e −, ingredienti a portata di tocco</span></div></li>
+        <li><div><b>Invia alla cucina</b><span>dopo aver ricontrollato il riepilogo</span></div></li>
+      </ol>
+    </div>
+  </section>
+</div>
+<div class="band" style="margin-top:40px"><div class="wrap">
+  <div class="strip" tabindex="0" aria-label="User flow completo, scorrevole"><img src="img/flow2.png" alt="User flow: dalla visualizzazione compatta al menù, al riepilogo e all’invio in cucina" width="2132" height="316"></div>
+  <p class="caption">Il flusso completo, schermata per schermata. Su schermi piccoli si scorre di lato.</p>
+</div></div>
+
+<div class="wrap">
+  <section class="sec">
+    <h2>Dettagli pensati per il servizio</h2>
+    <div class="body">
+      <ul class="points">
+        <li><b>Azioni a portata di pollice</b><span>I camerieri usano il telefono con una mano: le azioni principali stanno in basso, in alto solo quelle rare come tornare indietro o cambiare vista.</span></li>
+        <li><b>Errori resi impossibili</b><span>Una volta inviato l’ordine, il pulsante «meno» si disattiva: non si può togliere per sbaglio un piatto già in preparazione.</span></li>
+        <li><b>Cosa è cambiato</b><span>I piatti appena aggiunti si illuminano e restano segnati da un punto esclamativo finché non vengono inviati; se cambia solo la quantità, si evidenzia il numero.</span></li>
+      </ul>
+      <p class="muted" style="margin-top:28px">Tutti i componenti (bottom sheet, chip, FAB, tab, card) seguono Material Design 3. Dove i colori standard non davano abbastanza contrasto con lo sfondo, li abbiamo adattati.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Cosa ho imparato</h2>
+    <div class="body">
+      <ol class="steps">
+        <li><div><b>Togliere è una scelta di design</b><span>La ricerca nel menù sembrava ovviamente utile. Ragionando sul contesto reale, era più lenta delle categorie: a volte la funzione migliore è quella che non c’è.</span></div></li>
+        <li><div><b>I vincoli prevengono gli errori</b><span>Disattivare un’azione nel momento giusto, come il «meno» dopo l’invio, protegge l’utente meglio di qualsiasi messaggio di avviso.</span></div></li>
+        <li><div><b>Il passo che manca</b><span>Il progetto si è fermato al prototipo, senza test con camerieri reali. È il primo passo che farei per verificare le scelte, come ho poi fatto nella tesi su MeteoTrentino.</span></div></li>
+      </ol>
+    </div>
+  </section>
+</div>
+
+<a class="next bm" href="../beam/index.html"><div class="wrap"><small>Prossimo progetto</small><h2>B.E.A.M.</h2></div></a>
+<footer class="foot"><div class="wrap"><a href="../index.html">← Tutti i progetti</a><span>© 2026 Mattia Bresciani. Tutti i diritti riservati.</span><a href="../privacy.html">Privacy</a></div></footer>
+</body>
+</html>
